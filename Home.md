@@ -1,5 +1,4 @@
-Welcome to the 2016fallcadp_hw wiki!
-下載 
+下載 mini2016fall_with_leo.7z(在mdecourse/2016fallcadp倉儲裡的wiki下載)
 
 課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcadp.html
 
